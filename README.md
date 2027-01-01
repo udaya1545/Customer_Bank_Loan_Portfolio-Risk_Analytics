@@ -24,7 +24,7 @@ Customer loan records, including issue date, loan amount, grade, sub-grade, revo
 
 ## Dashboard Preview
 
-!\[Dashboard](images/dashboard.png)
+![Dashboard](images/dashboard.png)
 
 ## Key Findings
 
